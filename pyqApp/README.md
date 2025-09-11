@@ -1,3 +1,4 @@
 # pyqApp
 Deployed Link
-https://princepyq.netlify.app/
+
+https://mohitpyq114.netlify.app/
